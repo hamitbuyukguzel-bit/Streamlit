@@ -1,0 +1,19 @@
+Language: Python 3.9+
+
+Frontend: Streamlit
+
+Financial Analysis: Pandas-TA, yfinance
+
+Visualization: Plotly
+
+
+---
+
+### 3. Dependencies (`requirements.txt`)
+
+```text
+streamlit
+yfinance
+pandas
+pandas_ta
+plotly
